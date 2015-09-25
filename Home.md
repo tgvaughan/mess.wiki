@@ -1,1 +1,1 @@
-Welcome to the mess wiki!
+Dummy wiki to host readme images.
